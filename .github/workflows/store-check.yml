@@ -1,0 +1,28 @@
+name: Store check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  store-check:
+    runs-on: ubuntu-latest
+    name: Store admission checks
+    # Informational: fails until the Docker image is published (first release).
+    continue-on-error: true
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Store validator
+        run: npx --yes github:GladysAssistant/integration-store .
