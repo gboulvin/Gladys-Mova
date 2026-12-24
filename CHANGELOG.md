@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Security
+
+- Update `ws` to 8.23.4 (GHSA-37g9-w4hg-h9qr).
+
 ## [0.1.0] - 2026-11-14
 
 First version. It was written without a MOVA robot at hand, from the Dreame
