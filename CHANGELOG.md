@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-24
+
 ### Security
 
 - Update `ws` to 8.23.4 (GHSA-37g9-w4hg-h9qr).
@@ -48,5 +50,6 @@ real one. Please report what you see with the **Diagnostic** action.
   feature names, room names, error messages, widgets, scene cards and the user
   documentation.
 
-[Unreleased]: https://github.com/gboulvin/Gladys-Mova/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/gboulvin/Gladys-Mova/compare/v0.1.1...HEAD
+[0.1.1]: https://github.com/gboulvin/Gladys-Mova/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/gboulvin/Gladys-Mova/releases/tag/v0.1.0
